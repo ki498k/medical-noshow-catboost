@@ -12,7 +12,7 @@ Algoritma yang dipakai adalah CatBoost (`CatBoostClassifier`). Alasannya, CatBoo
 | --- | --- | --- |
 | Gita Hendaputri | 240611074 | Pemodelan CatBoost, testing, evaluasi metrik, dan perhitungan manual |
 | Mochamad Erik Pirmana | 240611075 | Data collection, preprocessing, dan splitting dataset |
-| Keisha | - | Poster laporan, slide presentasi, dan kompilasi pengumpulan |
+| Keisha Nazwa Effendi | 240611095 | Poster laporan, slide presentasi, dan kompilasi pengumpulan |
 
 ## Dataset dan Preprocessing
 
